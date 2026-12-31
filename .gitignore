@@ -1,0 +1,14 @@
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore secret files
+.env
+password.txt
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtual environments
+venv/
+.venv/
